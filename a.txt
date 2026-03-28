@@ -1,4 +1,8 @@
-byebye
+<<<<<<< HEAD
+bye
+=======
+bye
+>>>>>>> feature1
 
 
 hello2
