@@ -1,5 +1,5 @@
 <<<<<<< HEAD
-bye
+hello
 =======
 bye
 >>>>>>> feature1
